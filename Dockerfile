@@ -1,4 +1,4 @@
-FROM nginx:1.30.7-otel
+FROM nginx:1.30.8-otel
 
 RUN  touch /var/run/nginx.pid && \
      chown -R nginx:nginx /var/cache/nginx /var/run/nginx.pid /etc/nginx/conf.d
